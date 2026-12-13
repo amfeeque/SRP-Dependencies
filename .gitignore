@@ -1,0 +1,7 @@
+build/
+out/
+*.tar.bz2
+*.zip
+*.7z
+.DS_Store
+Thumbs.db
