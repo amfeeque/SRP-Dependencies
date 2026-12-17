@@ -1,6 +1,6 @@
 # SRP-Dependencies
 
-Third-party open-source C/C++ dependencies for building the client:
+Third-party open-source C/C++ dependencies mirrored for building the client without relying on external repositories:
 
 - `fmt` (12.1.0)
 - `nlohmann_json` (v3.12.0)
